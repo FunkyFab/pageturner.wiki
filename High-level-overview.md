@@ -3,4 +3,7 @@ The problem of using the pogo pins is that to cables are available, and that you
 
 I chose the solution of using the USB C, which an external power for my device.
 
+Some [researches](https://benkku.medium.com/the-remarkable-2-tablet-as-a-coding-writing-device-3981570343e2) have shown that actual tweaked keyboard do actually work, so all I had to do was to create a device that emulates a keyboard sending the proper key strokes when the pedals are pressed.
+
 The global solution can summarized with the following schema:
+![](https://www.bergeret.org/images/reMarkablePageTurner.png)
