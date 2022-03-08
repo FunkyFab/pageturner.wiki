@@ -9,3 +9,4 @@ You need:
 1. Soldering stuff
 
 # Prepare the software
+Please refer to [Adafruit](https://learn.adafruit.com/adafruit-metro-esp32-s2/arduino-ide-setup-2) web site for setting up the Arduino IDE for ESP32-S2
