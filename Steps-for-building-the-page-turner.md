@@ -8,4 +8,4 @@ You need:
 1. A audio cable male/female with jack 3.5 plugs like [this one](https://www.amazon.fr/gp/product/B07DCXJ9S8)
 1. Soldering stuff
 
-#Prepare the software
+# Prepare the software
