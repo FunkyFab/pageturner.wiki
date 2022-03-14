@@ -37,9 +37,13 @@ On the 3rd line, insert the Wifi password (to be adapted in the code if both the
 On the 4th line, insert the password but update OTA the ESP32.
 
 Compile and upload.
-The ESP32 should restart, and you should see a yellow flash (indicating the ESP 32 is scanning the Wifi networks), then purple (proper network has been scanned), and yellowish-green (Wifi connection done).
+The ESP32 should restart, and you should see a yellow flash (indicating the ESP 32 is scanning the Wifi networks), then purple (proper network has been scanned), and yellowish-green (Wifi connection done). An orange blink would mean that either none of the Wifi has been scanned, or the password does not work.
 
 Plug the pedals.
 When clicking the left pedal, the ESP 32 should blink blue; when clicking the right pedal, the ESP 32 should blink green 
 
 # On the reMarkable tablet
+Prefer refer to [here](https://github.com/FunkyFab/pageturner/wiki/Enabling-the-USB-C-port-of-the-reMarkable-2-tablet-in-host-mode)
+
+# Final test
+Plug the left USB of the ESP32 on a battery. The ESP32 should blink its sequence of colors. Plug the right USB on the OTG adapter, plug the OTG adapter on the reMarkable 2 tablet, and it should work
