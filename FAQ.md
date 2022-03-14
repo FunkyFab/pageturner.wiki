@@ -8,6 +8,6 @@ Then, with Wifi up, I decided I would have OTA (Over The Air) updates possible (
 
 # Your code is crappy. It doesn't not compile
 3 answers to that:
-- Some libraries are necessary. It's pretty easy to install libraries from Arduino IDE. I don't remember the one I used ...
+- Some libraries are necessary. It's pretty easy to install libraries from Arduino IDE. I don't remember the ones I used ...
 - Maybe you forgot to create a 'secrets.h' file containing the Wifi SSID, password and OTA password
 - Well... maybe you can try to find the problem, and give me the solution. I'll let the community enjoy
