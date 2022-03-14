@@ -46,4 +46,5 @@ When clicking the left pedal, the ESP 32 should blink blue; when clicking the ri
 Prefer refer to [here](https://github.com/FunkyFab/pageturner/wiki/Enabling-the-USB-C-port-of-the-reMarkable-2-tablet-in-host-mode)
 
 # Final test
-Plug the left USB of the ESP32 on a battery. The ESP32 should blink its sequence of colors. Plug the right USB on the OTG adapter, plug the OTG adapter on the reMarkable 2 tablet, and it should work
+Plug the left USB of the ESP32 on a battery. The ESP32 should blink its sequence of colors. Plug the right USB on the OTG adapter, plug the OTG adapter on the reMarkable 2 tablet, and it should work.
+Last task is to print a nice case with a 3D printer (model included) to give a nice finish. The material used should be translucent, so that we can see the color of the LED
