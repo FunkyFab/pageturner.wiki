@@ -41,3 +41,5 @@ The ESP32 should restart, and you should see a yellow flash (indicating the ESP 
 
 Plug the pedals.
 When clicking the left pedal, the ESP 32 should blink blue; when clicking the right pedal, the ESP 32 should blink green 
+
+# On the reMarkable tablet
