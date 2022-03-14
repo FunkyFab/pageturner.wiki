@@ -4,4 +4,4 @@ The tablet doesn't have any bluetooth, so it's not possible to use existing Blue
 It's not possible either to plug a keyboard, or anything working as a keyboard as the USB C port can't power up anything (the VBUS wire of the USB C port is not connected).
 So I decided to create a device that would allow this simple feature: turn the pages on the reMarkable 2 tablet when a foot switch is pressed.
 
-The following [video](https://youtu.be/M6HRV4eyFu4) shows my first prototype.
+The following [video](https://youtu.be/nRuhuR88iKk) shows my first prototype.
