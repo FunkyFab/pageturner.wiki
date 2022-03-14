@@ -6,11 +6,16 @@ Don't worry, you'll won't need to do that everytime, since I provided some code 
 For that, you need a SSH client tool such as [putty](https://www.putty.org/) or [MobaXterm](https://mobaxterm.mobatek.net/)
 Please refer to [remarkablewiki.com](https://remarkablewiki.com/tech/ssh)
 
-#Services creation
+# Services creation
 Log on you tablet and issue the commands:
-`wget https://github.com/FunkyFab/pageturner/blob/main/usbhost.service` and `https://github.com/FunkyFab/pageturner/blob/main/usbhost.timer`
+`wget https://github.com/FunkyFab/pageturner/blob/main/usbhost.service` and `https://github.com/FunkyFab/pageturner/blob/main/usbhost.timer`.
 The 2 files are downloaded from Github and copied on your tablet.
-Move them to /etc/systemd/system
+Move them to /etc/systemd/system.
 Issue the command
-`systemcl enable usbhost.timer`
+`systemcl enable usbhost.timer`.
+Reboot your tablet (`reboot` command) and check that the host mode is enabled by logging on your tablet and issuing the command `cat /sys/kernl/debug/ci_hdrc.0/role`. This command should display `host`.
+
+# What are these services doing?
+They are simply overriding the content of `/sys/kernl/debug/ci_hdrc.0/role`to `host`every minute.
+
 
