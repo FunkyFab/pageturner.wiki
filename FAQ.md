@@ -1,5 +1,5 @@
 # My ESP32 works initially well, but it stops after a while. Why?
-Some batteries stop when they think nothing is connected. And the ESP32 takes so little amps that the battery may think that nothnig is connected.
+Some batteries stop when they think nothing is connected. And the ESP32 takes so little amps that the battery may think that nothing is connected.
 
 # Why the hell such a complicated code? Couldn't it be more simple?
 Yes it could. But, for the same reason as for the previous question, if Wifi is turned off on my ESP32, the device take some little amps that the battery stops. And that's not the case when the Wifi is up (draining more current).
