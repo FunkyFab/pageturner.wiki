@@ -39,4 +39,5 @@ On the 4th line, insert the password but update OTA the ESP32.
 Compile and upload.
 The ESP32 should restart, and you should see a yellow flash (indicating the ESP 32 is scanning the Wifi networks), then purple (proper network has been scanned), and yellowish-green (Wifi connection done).
 
+Plug the pedals.
 When clicking the left pedal, the ESP 32 should blink blue; when clicking the right pedal, the ESP 32 should blink green 
