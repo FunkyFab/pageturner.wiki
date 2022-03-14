@@ -7,3 +7,10 @@ For that, you need a SSH client tool such as [putty](https://www.putty.org/) or 
 Please refer to [remarkablewiki.com](https://remarkablewiki.com/tech/ssh)
 
 #Services creation
+Log on you tablet and issue the commands:
+`wget https://github.com/FunkyFab/pageturner/blob/main/usbhost.service` and `https://github.com/FunkyFab/pageturner/blob/main/usbhost.timer`
+The 2 files are downloaded from Github and copied on your tablet.
+Move them to /etc/systemd/system
+Issue the command
+`systemcl enable usbhost.timer`
+
