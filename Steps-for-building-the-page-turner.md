@@ -10,3 +10,33 @@ You need:
 
 # Prepare the software
 Please refer to [Adafruit](https://learn.adafruit.com/adafruit-metro-esp32-s2/arduino-ide-setup-2) web site for setting up the Arduino IDE for ESP32-S2
+
+# Physical interfacing
+Cut your audio in the middle. Strip the wires on both sides of the cut so that you can solder the wires one by one.
+## On the ESP32 side
+Solder the audio ground to ESP32 ground (pin 5), right wire to pin 33 and left wire to pin 35
+## On the pedals side
+To be performed only if relevant (ie if the pedals do not have a 3.5mm jack plug).
+Solder the ground to each pedal through any wire on the each pedal (use same cable color).
+Solder the other wire of the left pedal to the left wire of the jack. Solder the other wire of the right pedal to the right wire of the jack.
+Carefully insulate the welds with heat shrink tubing.
+
+# ESP32 programming
+Plug the ESP32 to your computer with the left connector of the ESP32 board.
+Download the *.ino sketch from Github. Open it with Arduino IDE.
+In the same folder as the *.ino, create a secrets.h file, containing
+`
+#define SSID_1 ""
+#define SSID_2 ""
+#define WIFI_PASS ""
+#define OTA_PASSWD ""
+`
+On the first line, insert a Wifi AP to which the device can connect, between the double-quotes.
+On the second line, insert a alternate Wifi AP to which the device can connect, between the double-quotes.
+On the 3rd line, insert the Wifi password (to be adapted in the code if both the AP don't have the same password)
+On the 4th line, insert the password but update OTA the ESP32.
+
+Compile and upload.
+The ESP32 should restart, and you should see a yellow flash (indicating the ESP 32 is scanning the Wifi networks), then purple (proper network has been scanned), and yellowish-green (Wifi connection done).
+
+When clicking the left pedal, the ESP 32 should blink blue; when clicking the right pedal, the ESP 32 should blink green 
