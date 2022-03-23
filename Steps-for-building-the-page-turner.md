@@ -12,7 +12,7 @@ You need:
 Please refer to [Adafruit](https://learn.adafruit.com/adafruit-metro-esp32-s2/arduino-ide-setup-2) web site for setting up the Arduino IDE for ESP32-S2
 
 # Physical interfacing
-Cut your audio in the middle. Strip the wires on both sides of the cut so that you can solder the wires one by one.
+Cut your audio cable in the middle. Strip the wires on both sides of the cut so that you can solder the wires one by one.
 ## On the ESP32 side
 Solder the audio ground to ESP32 ground (pin 5), right wire to pin 33 and left wire to pin 35
 ## On the pedals side
