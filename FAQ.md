@@ -7,7 +7,7 @@ I wanted the device to operate as quickly as possible when plugged in. That's th
 Then, with Wifi up, I decided I would have OTA (Over The Air) updates possible (new programs can be uploaded to the ESP32 through the network, and not the USB cable).
 
 # After a system update on the tablet, the pedal no longer works
-After an update, the services are reset to default. The step [enable the host mode](https://github.com/FunkyFab/pageturner/wiki/Enabling-the-USB-C-port-of-the-reMarkable-2-tablet-in-host-mode)has to be performed once more.
+After an update, the services are reset to default. The step [enable the host mode](https://github.com/FunkyFab/pageturner/wiki/Enabling-the-USB-C-port-of-the-reMarkable-2-tablet-in-host-mode) has to be performed once more.
 
 # Your code is crappy. It doesn't not compile
 3 answers to that:
